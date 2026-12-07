@@ -16,7 +16,7 @@ En Zero Day Labs trabajo en:
 - **Handviewer** — experiencias de realidad aumentada con gestos de mano desde la webcam, en el navegador
 - **HumanViewer** — visión por computadora de cuerpo completo con cámara
 
-Desde Zero Day Labs también preparamos un gafete para un evento de Supabase, pensado para la comunidad de El Salvador.
+Desde Zero Day Labs también preparamos [un gafete para un evento de Supabase](https://builderday-badge.vercel.app/), pensado para la comunidad de El Salvador.
 
 **En desarrollo** — línea de visión por computadora:
 
