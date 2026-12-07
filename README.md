@@ -14,8 +14,16 @@ En Zero Day Labs trabajo en:
 
 - **Traductor LESSA** — herramienta para la lengua de señas salvadoreña (LESSA)
 - **Handviewer** — experiencias de realidad aumentada con gestos de mano desde la webcam, en el navegador
+- **HumanViewer** — visión por computadora de cuerpo completo con cámara
 
-Desde Zero Day Labs también preparamos un gafete para un evento de Supabase, pensado para la comunidad de El Salvador (desarrollo de Alexander Olmedo).
+Desde Zero Day Labs también preparamos un gafete para un evento de Supabase, pensado para la comunidad de El Salvador.
+
+**En desarrollo** — línea de visión por computadora:
+
+- Seguridad en entornos industriales: detección de equipo de protección personal y zonas de riesgo
+- Analítica de tiendas: flujo y recorrido de personas
+- Mapas de calor de tráfico de personas
+- Conteo de aforo en tiempo real
 
 Más en [zerodaylabs.dev](https://zerodaylabs.dev).
 
